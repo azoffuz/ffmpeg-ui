@@ -1,0 +1,31 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+
+# VS Code
+.vscode/
+
+# Project specifics
+temp/
+*.log
+history.json
+settings.json
+ffmpeg.exe
+ffplay.exe
+ffprobe.exe
+merge_list.txt
+list_*.txt
+*.mp4
+*.mkv
+*.mp3
+*.avi
+*.txt
+!requirements.txt
+!LICENSE
+!README*.md
+
+# Builds
+build/
+dist/
